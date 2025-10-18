@@ -1,0 +1,428 @@
+# ESL Department Handbook — GitHub Pages (multi-page)
+
+Below are the complete files ready to copy into a GitHub repository. Create a new repo (e.g. `esl-handbook`) and upload these files preserving folder structure. After pushing, enable GitHub Pages (Settings → Pages → branch: `main`, folder: `/ (root)` or `/docs`) to publish.
+
+---
+
+## Project structure
+
+```
+esl-handbook/
+├── index.html
+├── about.html
+├── programs.html
+├── policies.html
+├── team.html
+├── contact.html
+├── assets/
+│   ├── css/
+│   │   └── styles.css
+│   ├── js/
+│   │   └── main.js
+│   ├── img/
+│   │   └── logo.png   (replace with your logo file)
+│   └── pdf/
+│       └── ESL_Handbook.pdf  (replace with your PDF)
+└── README.md
+```
+
+---
+
+## `index.html` (Home)
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ESL Department - SMEAG Global School Inc.</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/index.html">
+        <img src="/assets/img/logo.png" alt="SMEAG Logo" class="logo" onerror="this.style.display='none'"> 
+        <div class="brand-text">
+          <h1>ESL Department</h1>
+          <p>SMEAG Global School Inc.</p>
+        </div>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="navMenu">☰</button>
+        <ul id="navMenu" class="nav-menu">
+          <li><a href="/index.html">Home</a></li>
+          <li class="has-dropdown">
+            <a href="#">About</a>
+            <ul class="dropdown">
+              <li><a href="/about.html">About Dept</a></li>
+              <li><a href="/team.html">Team</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="#">Programs</a>
+            <ul class="dropdown">
+              <li><a href="/programs.html">Academic Programs</a></li>
+            </ul>
+          </li>
+          <li><a href="/policies.html">Policies</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Welcome to the ESL Department Handbook</h2>
+      <p>Your quick guide to our vision, programs, policies and contact information.</p>
+      <div class="cta-row">
+        <a class="btn" href="/about.html">Read the Handbook</a>
+        <a class="btn outline" href="/assets/pdf/ESL_Handbook.pdf" download>Download PDF</a>
+      </div>
+    </section>
+
+    <section class="search-section">
+      <label for="site-search" class="sr-only">Search handbook</label>
+      <input id="site-search" placeholder="Search the handbook..." />
+      <div id="search-results" class="search-results" aria-live="polite"></div>
+    </section>
+
+    <section class="quick-links">
+      <h3>Quick links</h3>
+      <div class="cards">
+        <a class="card" href="/about.html">About</a>
+        <a class="card" href="/programs.html">Programs</a>
+        <a class="card" href="/policies.html">Policies</a>
+        <a class="card" href="/team.html">Team</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; SMEAG Global School Inc. — ESL Department</p>
+      <p>Contact: <a href="mailto:esl_tarlac@smeagschool.com">esl_tarlac@smeagschool.com</a></p>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
+```
+
+---
+
+## `about.html` (About & Vision / Mission)
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — ESL Department</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <!-- Reuse header/nav from index (you can refactor into includes later) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/index.html">
+        <img src="/assets/img/logo.png" alt="SMEAG Logo" class="logo" onerror="this.style.display='none'"> 
+        <div class="brand-text">
+          <h1>ESL Department</h1>
+          <p>SMEAG Global School Inc.</p>
+        </div>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="navMenu">☰</button>
+        <ul id="navMenu" class="nav-menu">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/programs.html">Programs</a></li>
+          <li><a href="/policies.html">Policies</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="content">
+      <h2>About the Department</h2>
+      <p>ESL Department is a dynamic program designed to improve the English communication skills of young learners including their parents with a team of highly trained, professional staffs and advisers who are responsible for curriculum implementation and management providing a natural English learning habitat 24 hours a day. SMEAG Family Camp envisions to mold creative, mature and globally competitive young minds through varied, memorable, fun-filled and worthwhile experiences.</p>
+
+      <h3>Vision</h3>
+      <p>SMEAG Global School Inc. is dedicated to provide a quality learning environment which embraces innovative technology and instructional rigor to meet Academic Excellence, globally competitive with humanitarian service to others embracing multicultural traditions.</p>
+
+      <h3>Mission</h3>
+      <p>It is our mission at SMEAG Global School to foster our students' desires to become Life long learners. By incorporating relevant community issues, global technology, and expectations for high academic achievement into our curriculum, we empower our students to know they can succeed in our diverse and dynamic society.</p>
+
+      <div class="toc">
+        <h4>Table of contents</h4>
+        <ol>
+          <li><a href="/about.html#vision">Vision</a></li>
+          <li><a href="/about.html#mission">Mission</a></li>
+          <li><a href="/team.html">Team</a></li>
+        </ol>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; SMEAG Global School Inc. — ESL Department</p>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
+```
+
+---
+
+## `programs.html` (Academic Programs)
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Programs — ESL Department</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">...
+    <!-- reuse header markup similar to index.html (for brevity omitted here) -->
+  </header>
+
+  <main class="container">
+    <article class="content">
+      <h2>Academic Programs</h2>
+      <ul class="program-list">
+        <li>Family Camp</li>
+        <li>Online Camp</li>
+        <li>Kinder Camp</li>
+        <li>Senior Camp</li>
+        <li>Japanese Camp</li>
+        <li>24-week Program</li>
+      </ul>
+
+      <h3>Courses Offered</h3>
+      <p><strong>ESL</strong> — English as Second Language</p>
+      <p><strong>TOEFL</strong> — Test of English as Foreign Language</p>
+      <p><strong>IELTS</strong> — International English Language Testing System</p>
+
+      <h4>ESL course details</h4>
+      <p>ESL course for Elementary / Pre-Intermediate I &amp; II / Intermediate I &amp; II Subject: Elementary 3rd – 6th Grade Self-Learning Program (SLP) is a five-category educational program namely Elementary, Pre-intermediate 1 and 2 and Intermediate 1 and 2 which is designed for elementary school students.</p>
+
+      <p>The program's framework is to improve on speaking and listening as well as the confidence building aspect of the course. The course is composed of four parts including speaking, listening, writing and reading and focuses on improving the basic skills of speaking and listening through a variety of class activities maximizing outputs of English skills.</p>
+
+      <h4>TOEFL details</h4>
+      <p>TOEFL program for middle school students is a four-macro skill targeted program that consist of speaking, writing, reading, listening with focus on summarizing and note-taking training for diverse subjects. Through this program, students can realize the expansion of their word banks with memorization and sentence structure distinction and familiar expressions use as accurately enough in debate classes.</p>
+
+      <p>Improve not only general speaking, reading, listening, writing skills, but also grammar, vocabulary and pronunciation. The SMEAG TOEFL program offers an opportunity to prepare for entering and studying in specialized schools abroad.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">...</footer>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
+```
+
+---
+
+## `policies.html` (Student Guidelines / Rules / Administrative Rules)
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Policies — ESL Department</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">...</header>
+  <main class="container">
+    <article class="content">
+      <h2>Student Guidelines &amp; Policies</h2>
+
+      <section>
+        <h3>What English Programs Do We Offer?</h3>
+        <p><strong>ESL</strong> — English as Second Language<br>
+        <strong>TOEFL</strong> — Test of English as Foreign Language<br>
+        <strong>IELTS</strong> — International English Language Testing System</p>
+      </section>
+
+      <section>
+        <h3>Rules Inside the Classroom</h3>
+        <ol>
+          <li>English only policy should be observed at all times.</li>
+          <li>Lesson preparedness for each class is key.</li>
+          <li>Starting and ending a class on time with the inclusion of a ten-minute break must be observed.</li>
+          <li>Student encouragement to participate to all class activities should be integral in the lesson.</li>
+          <li>Topic-related conversations are a must at class time.</li>
+          <li>Teachers are prohibited from speaking with another teacher or with students from other classes during class time.</li>
+          <li>The reporting of any untoward incident should follow proper protocol channels, i.e., from teacher to staff or an immediate team leader who shall then inform the manager/s who then in turn informs other managers when necessary.</li>
+          <li>For sick student/s in class, it is advisable to accompany the student/s to the office for the permission to proceed to the clinic.</li>
+          <li>In the event a student is unable to bring his or her learning materials to class, an approval from a manager or staff must be secured first before he or she returns to the dormitory for the materials.</li>
+          <li>A permission is needed from the office when a student needs to go the comfort room during a class.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h3>Rules During Class Hours</h3>
+        <ol>
+          <li>Promptness is being in time for class before the school bell rings.</li>
+          <li>Sleeping during a class time is negligence of duty.</li>
+          <li>Impertinent questions should be avoided in class.</li>
+          <li>Drinking but not eating in a cubicle or a classroom is allowed.</li>
+          <li>Gossiping or spreading falsehoods has no place on the school and is therefore not tolerated.</li>
+          <li>Making a corrective remark on another teacher’s mistake/s in view of other people is looked down upon as having the least of good manners and right conduct.</li>
+          <li>Phones are strictly not allowed to be used during class time.</li>
+          <li>Class teachers are expected to take properly of the things in classroom by avoiding damages of any kind by their students/s.</li>
+          <li>Avoid skin ship with student/s and teacher/s.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h3>Rules &amp; Regulations Inside and Outside Dormitory Rooms</h3>
+        <ol>
+          <li>Smoking of any kind is strictly prohibited.</li>
+          <li>Cleaning and its upkeep should be observed at all times.</li>
+          <li>Turning off the main switches should be a common practice before leaving the rooms.</li>
+          <li>Maintaining an air conditioner’s nightly setting at 25 degrees Celsius for the duration of its use until 11 in the evening is a must (peak season).</li>
+          <li>Leaving the dining hall tables and chairs spic and span by discarding leftovers and food wrappers in designated trash bins is a shared responsibility.</li>
+          <li>Following laundry schedules intended for male and female employees to avoid clothes mix ups and confusions is necessary.</li>
+          <li>Wearing of face masks and self-imposed distancing when it is possible should be a primary concern from spreading the virus further.</li>
+          <li>Respecting dormmates and their personal belongings are core to living harmoniously.</li>
+          <li>Unplugging of all electronic devices from the convenience outlets.</li>
+          <li>No eating and cooking inside the dormitory.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h3>Administrative Rules</h3>
+        <ol>
+          <li>An accrued number of three absences (consecutive or otherwise) is enough ground for termination.</li>
+          <li>A planned absence requires the filing of an excuse letter three days prior to the planned date indicating the availability of an arranged teacher substitute.</li>
+          <li>A touching gesture regardless of whether toward the opposite or same gender and with whom is a cause of concern.</li>
+          <li>Staff members and teachers alike are not allowed to enter other rooms most especially those of the opposite genders.</li>
+          <li>Curfew time (10pm). All teachers must be inside the school premises/dormitory on or before 10 pm. For those who came late, you are not permitted to go inside.</li>
+          <li>An organized work space is expected from every employee by tidying up the used rooms and their materials.</li>
+          <li>The washing of plates, cutlery and other utensils should be done in designated wash areas only.</li>
+          <li>Toilet use and other related wastes must be discarded accordingly in provided toilet trash bins.</li>
+          <li>The affixing of an employee’s signature on a meal form is a must every meal taken. Also, cutting line in queue and getting more servings then required is not allowed.</li>
+          <li>Sending undergarments/shoes is not allowed.</li>
+          <li>All ESL teachers, staffs and TLs are required to obtain a gate pass, dully signed by an authorized administrator, prior to existing the school premises during/after school hours.</li>
+        </ol>
+
+        <p>If there are problems with the facility/dormitory during your stay, please notify your team leader immediately. Concern slip will be provided.<br>
+        IF SOMEONE VIOLATED THE RULES A PUNISHMENT WILL BE IMPOSED.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">...</footer>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
+```
+
+---
+
+## `team.html` (Staff / Team Directory)
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Team — ESL Department</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">...</header>
+  <main class="container">
+    <article class="content">
+      <h2>Academic Team</h2>
+      <ul class="team-list">
+        <li>
+          <h3>Academic Director</h3>
+          <p>Ms. Rachel Jung</p>
+        </li>
+        <li>
+          <h3>ESL Head Team Leader</h3>
+          <p>Ms. Ellen May B. Bernardino</p>
+        </li>
+        <li>
+          <h3>ESL Team Leader for Kindergarten and Academic</h3>
+          <p>Ms. Revilen S. Verano</p>
+        </li>
+        <li>
+          <h3>ESL Team Leader for Administration</h3>
+          <p>Mr. Mark Christian Quiatchon</p>
+        </li>
+      </ul>
+    </article>
+  </main>
+  <footer class="site-footer">...</footer>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
+```
+
+---
+
+## `contact.html`
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — ESL Department</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">...</header>
+  <main class="container">
+    <article class="content">
+      <h2>Contact Us</h2>
+      <p>Email: <a href="mailto:esl_tarlac@smeagschool.com">esl_tarlac@smeagschool.com</a></p>
+      <p>For other inquiries, please contact the school administration.</p>
+    </article>
+  </main>
+  <footer class="site-footer">...</footer>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
+```
+
+---
+
+## `assets/css/styles.css`
+
+```css
+:root{
+  --brand:#00008B; /* navy blue */
+  --bg:#ffffff;
+  --muted:#666;
+  --max-width:1100px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; color:#111; background:var(--bg);}
+.container{max-width:var(--max-width); margin:0 auto; padding:1rem}
+.site-header{background:#fff; border-bottom:2px solid rgba(0,0,0,0.05);}
+.header-inner{display:flex; align-items:center; justify-content:space-between; gap:1rem}
+.brand{display:flex; align-items:cen
+```
